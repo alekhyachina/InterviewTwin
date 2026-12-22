@@ -1,0 +1,20 @@
+# API keys
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Personal output of interviews: recordings, transcripts, reports, sound checks
+*.wav
+interview-twin-live/debug/
+interview-twin-live/interview_report.md
+interview-twin-live/sound_check.json
+
+# Local logs, backups and drafts
+assistant/logs/
+assistant/backups/
+tests/logs/
+run_patched_half.txt
+interview-twin-findings.md
+resume/
