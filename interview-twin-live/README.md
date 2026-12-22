@@ -30,7 +30,7 @@ the command-file launcher instead:
 
 On another computer, run `.\run.ps1`; it creates the environment the first time.
 
-**Keys:** the app needs your Gradium key and your Anthropic key. Save both in the project-level [`.env`](/D:/Downloads/InterviewTwinSayan/InterviewTwin/.env):
+**Keys:** the app needs your Gradium key and your Anthropic key. Save both in the project-level `.env`:
 
 ```dotenv
 GRADIUM_API_KEY=your-gradium-key

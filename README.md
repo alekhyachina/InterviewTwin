@@ -9,7 +9,7 @@
 
 ## API keys
 
-Open [`.env`](/D:/Downloads/InterviewTwinSayan/InterviewTwin/.env) in the project folder and paste each key:
+Open `.env` in the project folder and paste each key:
 
 ```dotenv
 GRADIUM_API_KEY=your-gradium-key
